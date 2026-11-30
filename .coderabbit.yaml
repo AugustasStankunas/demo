@@ -1,0 +1,8 @@
+# CodeRabbit nustatymai šiam projektui
+language: "lt-LT"
+tone_instructions: "Rašyk paprastai, kad suprastų ir ne programuotojas. Prie kiekvienos rastos problemos trumpai paaiškink, kokia jos žala verslui."
+reviews:
+  profile: "assertive"
+  high_level_summary: true
+  sequence_diagrams: false
+  poem: false
